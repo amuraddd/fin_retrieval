@@ -1,0 +1,25 @@
+[project]
+name = "fin-retrieval"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "certifi",
+    "lxml>=5.3",
+    "psycopg[binary]>=3.2,<4",
+    "pyarrow>=26.0.1",
+    "pymupdf>=1.24.11,<2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.optional-dependencies]
+inference = [
+    "langchain-text-splitters>=1,<2",
+    "llama-cpp-python>=0.3,<0.4",
+    "neo4j>=6,<7",
+    "numpy>=2,<3",
+    "sentence-transformers>=5,<6",
+    "torch>=2.6",
+    "transformers>=5.15,<6",
+]

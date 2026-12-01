@@ -1,0 +1,129 @@
+{
+  "source": "rag.chunk_embeddings",
+  "total_filings": 581,
+  "completed_filings": 570,
+  "excluded_filing_count": 11,
+  "excluded_filings": [
+    {
+      "dataset_name": "financebench",
+      "document_name": "AMD_2022_10K",
+      "chunk_count": 177,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "32307643-dbec-54e7-9ef9-34518cc18c10",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "financebench",
+      "document_name": "CVSHEALTH_2018_10K",
+      "chunk_count": 587,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "1e7196f4-7a24-53a9-b7c4-d92e7048e46a",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "financebench",
+      "document_name": "JPMORGAN_2022_10K",
+      "chunk_count": 644,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "52ad9a08-1b0c-5d18-9241-b262960b2f4b",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "finder",
+      "document_name": "CHTR",
+      "chunk_count": 159,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "ff08f71e-0566-5ee6-99fd-63839a9c4121",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "finder",
+      "document_name": "DAL",
+      "chunk_count": 147,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "2eecf66a-06b4-54fe-8b90-d1775ebde28c",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "finder",
+      "document_name": "FAST",
+      "chunk_count": 110,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "f5db4cae-5af5-5266-a0b8-eb2194832c0e",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "finder",
+      "document_name": "GRMN",
+      "chunk_count": 104,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "0f822157-2eb8-54dd-bdf8-5048391c195b",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "finder",
+      "document_name": "JNPR",
+      "chunk_count": 160,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "9cc8af89-717f-57d6-bdac-fdc909c1c1d5",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "finder",
+      "document_name": "LNT",
+      "chunk_count": 157,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "fcc8ddcd-1414-5e0e-93cb-75403e8f0a33",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    },
+    {
+      "dataset_name": "finder",
+      "document_name": "MET",
+      "chunk_count": 432,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "52ae9e09-51b5-50eb-a4ee-9b9465a89195",
+      "error": "NER-Standard returned invalid JSON."
+    },
+    {
+      "dataset_name": "finder",
+      "document_name": "TRV",
+      "chunk_count": 309,
+      "missing_graphs": [
+        "entity",
+        "knowledge_anchor"
+      ],
+      "failed_chunk_id": "62038075-35c7-583e-b7e5-a41ba3096893",
+      "error": "NER-Standard reached the output limit. Increase max_tokens."
+    }
+  ]
+}
